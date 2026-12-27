@@ -60,6 +60,7 @@ Everybody knows that the *tail* should be pointed. Load the pointed tail and the
 
 ## Related projects
 
+- [balance-the-shortest-pole](https://github.com/Kursat6155/balance-the-shortest-pole): balance a shrinking pole and compare with the proven limit for your reaction time
 - [lightest-bridge](https://github.com/Kursat6155/lightest-bridge): draw a truss and compare it with the proven optimum
 - [simulations-that-lie](https://github.com/Kursat6155/simulations-that-lie): two simulations, one with wrong physics; can you spot it?
 - [pde-lab](https://github.com/Kursat6155/pde-lab): tested solvers for the wave and heat equations, checked against measurements
