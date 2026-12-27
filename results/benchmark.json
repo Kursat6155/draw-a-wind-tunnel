@@ -1,0 +1,86 @@
+{
+ "source": "Schaefer and Turek (1996), cases 2D-1 and 2D-2",
+ "runs": [
+  {
+   "case": "2D-1",
+   "cells": 10,
+   "meanSpeed": 0.05,
+   "cdMax": 5.603198108728809,
+   "clMax": 0.010907038924721777,
+   "dp": 0.11356038473638641,
+   "steps": 8001,
+   "seconds": 4
+  },
+  {
+   "case": "2D-1",
+   "cells": 20,
+   "meanSpeed": 0.05,
+   "cdMax": 5.588832217688213,
+   "clMax": 0.010499751472048678,
+   "dp": 0.11568869765137357,
+   "steps": 16001,
+   "seconds": 28
+  },
+  {
+   "case": "2D-1",
+   "cells": 40,
+   "meanSpeed": 0.05,
+   "cdMax": 5.580940302410451,
+   "clMax": 0.010668667369138905,
+   "dp": 0.11678732676067316,
+   "steps": 32001,
+   "seconds": 292
+  },
+  {
+   "case": "2D-2",
+   "cells": 10,
+   "meanSpeed": 0.05,
+   "cdMax": 3.343949328493228,
+   "clMax": 0.7470956594402566,
+   "strouhal": 0.29275169167011167,
+   "steps": 18800,
+   "seconds": 10
+  },
+  {
+   "case": "2D-2",
+   "cells": 20,
+   "meanSpeed": 0.05,
+   "cdMax": 3.3207097933384153,
+   "clMax": 1.0117163524311663,
+   "strouhal": 0.2977399835352379,
+   "steps": 37600,
+   "seconds": 80
+  },
+  {
+   "case": "2D-2",
+   "cells": 30,
+   "meanSpeed": 0.05,
+   "cdMax": 3.2557839873780043,
+   "clMax": 0.9920126223175553,
+   "strouhal": 0.29950451054738525,
+   "steps": 56400,
+   "seconds": 277
+  },
+  {
+   "case": "2D-2",
+   "cells": 40,
+   "meanSpeed": 0.05,
+   "cdMax": 3.2518402322280116,
+   "clMax": 1.006703235871528,
+   "strouhal": 0.29983844102373863,
+   "steps": 75200,
+   "seconds": 543
+  },
+  {
+   "case": "summary",
+   "shown": {
+    "drag coefficient": "5.581",
+    "lift coefficient": "0.0107",
+    "pressure difference": "0.1168",
+    "largest drag coefficient": "3.252",
+    "largest lift coefficient": "1.007",
+    "vortex frequency (Strouhal)": "0.2998"
+   }
+  }
+ ]
+}

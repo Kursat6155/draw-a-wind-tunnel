@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Draw a wind tunnel: a benchmarked lattice Boltzmann solver and a drag challenge"
+type: software
+authors:
+  - family-names: "Deniz"
+    given-names: "Kürşat"
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/Kursat6155/draw-a-wind-tunnel"
+url: "https://kursat6155.github.io/draw-a-wind-tunnel/"

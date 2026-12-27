@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draw a shape in a wind tunnel and lower its drag</title>
+<meta name="description" content="Draw around a round payload and see the flow react. Measure the drag, beat the record, and check the solver against a published benchmark.">
+<link rel="canonical" href="https://kursat6155.github.io/draw-a-wind-tunnel/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Can you draw a shape with less drag?">
+<meta property="og:description" content="A wind tunnel in your browser, checked against a published benchmark. Draw, measure, beat the record.">
+<meta property="og:url" content="https://kursat6155.github.io/draw-a-wind-tunnel/">
+<meta property="og:image" content="https://kursat6155.github.io/draw-a-wind-tunnel/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M30 16L12 25a9 9 0 1 1 0-18z' fill='%231b2530'/><circle cx='11' cy='16' r='6' fill='%23f2b90f'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main>
+  <h1>Can you draw a shape with less drag?</h1>
+  <p>The yellow payload must stay. Draw around it and watch the flow change. Material may only go inside the dashed line.</p>
+  <canvas id="tunnel" tabindex="0" role="img" aria-label="Wind tunnel. Flow from left to right around a yellow round payload. Use arrow keys to move the brush and space to paint."></canvas>
+  <span id="live-cursor" class="sr" role="status"></span>
+  <p id="status" role="status"></p>
+  <progress id="bar" max="1" value="0" hidden aria-label="Measurement progress"></progress>
+  <div class="tools">
+    <button id="measure" class="main">Measure the drag</button>
+    <button id="copy" disabled>Copy my result</button>
+    <span id="best"></span>
+  </div>
+  <div class="tools">
+    <button id="add" aria-pressed="true">Add</button>
+    <button id="erase" aria-pressed="false">Erase</button>
+    <button id="undo">Undo</button>
+    <label>Brush <input type="range" id="size" min="0" max="5" value="2"></label>
+    <label><input type="checkbox" id="mirror" checked> Mirror</label>
+    <select id="preset" aria-label="Load a shape">
+      <option value="">Load a shape</option>
+      <option value="bare">Bare payload</option>
+      <option value="tail">Pointed tail</option>
+      <option value="nose">Pointed nose</option>
+      <option value="plate">Thin plate behind</option>
+      <option value="box">Box</option>
+    </select>
+    <button id="pause">Pause</button>
+  </div>
+  <textarea id="share" rows="3" aria-label="Your result" hidden></textarea>
+  <p class="note">Colours show rotation in the flow: orange turns one way, blue the other. Live drag coefficient, still settling: <output id="live">–</output></p>
+
+  <section>
+    <h2>Before you draw: which end should be pointed?</h2>
+    <p>Load the pointed tail and the pointed nose, and measure both. Then try to explain why a longer tail helps at first and hurts later. Two forces compete: the pressure difference between front and back, and the friction along the skin.</p>
+  </section>
+
+  <section>
+    <h2>Is this flow real?</h2>
+    <p>The same solver was run on a benchmark that research groups published in 1996, flow around a cylinder in a channel:</p>
+    <!-- BENCH:START -->
+<div class="scroll"><table>
+<tr><th>Quantity</th><th>This solver</th><th>Published range</th></tr>
+<tr><td>drag coefficient (Re 20)</td><td>5.581</td><td>5.57 to 5.59</td></tr>
+<tr><td>lift coefficient (Re 20)</td><td>0.0107</td><td>0.0104 to 0.0110</td></tr>
+<tr><td>pressure difference (Re 20)</td><td>0.1168</td><td>0.1172 to 0.1176</td></tr>
+<tr><td>largest drag coefficient (Re 100)</td><td>3.252</td><td>3.22 to 3.24</td></tr>
+<tr><td>largest lift coefficient (Re 100)</td><td>1.007</td><td>0.98 to 1.02</td></tr>
+<tr><td>vortex frequency (Strouhal) (Re 100)</td><td>0.2998</td><td>0.295 to 0.305</td></tr>
+</table></div>
+<p>Four of six values lie inside the published range. The other two miss it by about 0.4%.</p>
+<!-- BENCH:END -->
+    <p>The drawing game uses a coarser grid and blocky edges, so read its numbers as comparisons between shapes. The measurement always starts the same way and uses only basic arithmetic, so every computer gets the same result.</p>
+  </section>
+
+  <section>
+    <h2>What it leaves out</h2>
+    <p>The flow is two-dimensional and slow: the Reynolds number is 100, about that of a pin in a light breeze. Around cars and aircraft it is millions, the flow is turbulent and other shapes win.</p>
+    <p class="links"><a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source, method and record list</a>
+    <a href="https://eigenarium.com/en/sim/fluid-flow/">Explore vortex streets and channel flow on Eigenarium</a>
+    <a href="https://kursat6155.github.io/lightest-bridge/">Play next: draw the lightest bridge</a></p>
+  </section>
+</main>
+<footer>Made by <a href="https://github.com/Kursat6155">Kürşat Deniz</a></footer>
+</body>
+</html>
