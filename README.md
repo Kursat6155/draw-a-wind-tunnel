@@ -64,6 +64,7 @@ Everybody knows that the *tail* should be pointed. Load the pointed tail and the
 - [lightest-bridge](https://github.com/Kursat6155/lightest-bridge): draw a truss and compare it with the proven optimum
 - [simulations-that-lie](https://github.com/Kursat6155/simulations-that-lie): two simulations, one with wrong physics; can you spot it?
 - [pde-lab](https://github.com/Kursat6155/pde-lab): tested solvers for the wave and heat equations, checked against measurements
+- [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 
 ## Citation and author
 
