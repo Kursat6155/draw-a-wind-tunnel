@@ -1,6 +1,6 @@
-# Can you draw a shape with less drag?
+# Draw a Wind Tunnel: A Browser Game About Drag
 
-A wind tunnel in your browser. Draw around the yellow payload, watch the vortices react, and measure the drag. **The solver behind it is checked against a published benchmark.**
+A browser wind tunnel where you draw a shape and measure its drag with a checked flow solver.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/draw-a-wind-tunnel/)
 
@@ -9,6 +9,8 @@ A wind tunnel in your browser. Draw around the yellow payload, watch the vortice
 [![CI](https://github.com/Kursat6155/draw-a-wind-tunnel/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/draw-a-wind-tunnel/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-blue.svg)
+
+A wind tunnel in your browser. Draw around the yellow payload, watch the vortices react, and measure the drag. **The solver behind it is checked against a published benchmark.**
 
 ## Record list
 
@@ -54,10 +56,6 @@ Everybody knows that the *tail* should be pointed. Load the pointed tail and the
 - **A narrow channel.** The walls are four payload diameters apart, which raises the drag. The numbers are not those of a shape in open air.
 - **Blocky edges in the game.** The payload is 16 cells wide. Use the game's numbers to compare shapes with each other. The benchmark uses a finer grid and follows the true circle.
 
-## Go further
-
-[**Fluid Flow on Eigenarium**](https://eigenarium.com/en/sim/fluid-flow/), on my free site with 48 live science simulations, lets you change speed and viscosity, paint walls and measure the frequency of the vortices.
-
 ## Related projects
 
 - [balance-the-shortest-pole](https://github.com/Kursat6155/balance-the-shortest-pole): balance a shrinking pole and compare with the proven limit for your reaction time
@@ -66,6 +64,12 @@ Everybody knows that the *tail* should be pointed. Load the pointed tail and the
 - [pde-lab](https://github.com/Kursat6155/pde-lab): tested solvers for the wave and heat equations, checked against measurements
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
+
+## Related simulations
+
+- [Fluid Flow](https://eigenarium.com/en/sim/fluid-flow/): flow around obstacles with more controls.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Citation and author
 
